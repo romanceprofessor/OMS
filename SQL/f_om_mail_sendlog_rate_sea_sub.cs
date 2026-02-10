@@ -1,0 +1,48 @@
+﻿using System;
+using System.Data.SqlClient;
+
+using F_LOGIS_CODE.CommonA;
+
+namespace OMS.SQL
+{
+    public class f_om_mail_sendlog_rate_sea_sub
+    {
+        public static string save_Mail_Rate_SEA_Sub_Mail_Seq(string sArg_Seq, string sArg_Frt_Name, string sArg_C20, string sArg_C40, string sArg_C40HQ, string sArg_Sur_Charge, string sArg_Free_Time,
+                                                    string sArg_Validity, string sArg_Send_No)
+        {
+            //=====
+            string sqlText;
+
+            //=====   
+            sqlText = "INSERT INTO F_OM_MAIL_SENDLOG_RATE_SEA_SUB ( SEQ, FRT_NAME, C_20, C_40, C_40HQ, SUR_CHARGE, FREE_TIME, VALIDITY, SEND_NO, W_ID ) VALUES ( " +
+                                "'" + sArg_Seq + "'" + " , " +
+                                "'" + sArg_Frt_Name + "'" + " , " +
+                                "'" + sArg_C20 + "'" + " , " +
+                                "'" + sArg_C40 + "'" + " , " +
+                                "'" + sArg_C40HQ + "'" + " , " +
+                                "'" + sArg_Sur_Charge + "'" + " , " +
+                                "'" + sArg_Free_Time + "'" + " , " +
+                                "'" + sArg_Validity + "'" + " ,  " +
+                                "'" + sArg_Send_No + "'" + " ,  " +
+                                "'" + Common.comVarUserID + "'" + "   " +
+                                " ) ";
+
+            Common.DataReaderExcInsertUpdate(sqlText);
+
+            return "SAVE";
+        }
+
+        public static SqlDataReader get_Mail_Rate_SEA_Sub_Mail_Seq(string sArg_Send_No)
+        {
+            //=====
+            string sqlText;
+
+            //=====
+            sqlText = "SELECT * FROM F_OM_MAIL_SENDLOG_RATE_SEA_SUB WHERE SEND_NO = '" + sArg_Send_No + "'  ORDER BY SEQ ";
+
+            SqlDataReader dr = Common.DataReaderConnectExcute(sqlText);
+
+            return dr;
+        }
+    }
+}

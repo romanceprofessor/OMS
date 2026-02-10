@@ -1,0 +1,1590 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4E065EDC-1519-4DAF-A468-C7A47326EF51}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OMS</RootNamespace>
+    <AssemblyName>OMS</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>게시\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <IntermediateOutputPath>C:\Users\USER\AppData\Local\Temp\vsDACD.tmp\x86\Debug\</IntermediateOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <IntermediateOutputPath>C:\Users\USER\AppData\Local\Temp\vsDACD.tmp\x86\Release\</IntermediateOutputPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>OMS.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.BonusSkins.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v13.1.Core, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v13.1">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Office.v13.1.Core, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v13.1.Core, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v13.1.Core">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v13.1.Core, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.SpellChecker.v13.1.Core, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v13.1">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v13.1.UI, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v13.1">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v13.1.Core">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v13.1.UI, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v13.1.Wizard, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v13.1">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v13.1.Extensions, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraScheduler.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v13.1.Core, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v13.1.Extensions, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpellChecker.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraTreeList.v13.1, Version=13.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="ListViewColumSortDLL">
+      <HintPath>Service References\ListViewColumSortDLL.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Outlook, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\FM_MAIN\packages\WindowsAPICodePack-Core.1.1.2\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\FM_MAIN\packages\WindowsAPICodePack-Shell.1.1.1\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI">
+      <HintPath>..\..\..\FLOGIS_VNM\F_LOGIS_SEA\F_LOGIS_SEA\bin\Release\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML">
+      <HintPath>..\..\..\FLOGIS_VNM\F_LOGIS_SEA\F_LOGIS_SEA\bin\Release\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net, Version=2.4.1.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats">
+      <HintPath>..\..\..\FLOGIS_VNM\F_LOGIS_SEA\F_LOGIS_SEA\bin\Release\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp">
+      <HintPath>Service References\PdfSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CommonA\Mail.cs" />
+    <Compile Include="DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingCaution.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingCaution.Designer.cs">
+      <DependentUpon>frmBookingCaution.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingDaily_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingDaily_Report.Designer.cs">
+      <DependentUpon>frmBookingDaily_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingGraphic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingGraphic.Designer.cs">
+      <DependentUpon>frmBookingGraphic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingInput.Designer.cs">
+      <DependentUpon>frmBookingInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingInput_AO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingInput_AO.Designer.cs">
+      <DependentUpon>frmBookingInput_AO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingInput_SI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingInput_SI.Designer.cs">
+      <DependentUpon>frmBookingInput_SI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingInput_SO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingInput_SO.Designer.cs">
+      <DependentUpon>frmBookingInput_SO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingOP_Save.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingOP_Save.Designer.cs">
+      <DependentUpon>frmBookingOP_Save.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingSearch.Designer.cs">
+      <DependentUpon>frmBookingSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingStatus.Designer.cs">
+      <DependentUpon>frmBookingStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingStatus_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingStatus_1.Designer.cs">
+      <DependentUpon>frmBookingStatus_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingTracing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingTracing.Designer.cs">
+      <DependentUpon>frmBookingTracing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBookingTracing_Detail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBookingTracing_Detail.Designer.cs">
+      <DependentUpon>frmBookingTracing_Detail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM.Designer.cs">
+      <DependentUpon>frmBooking_DIM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM_AO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM_AO.Designer.cs">
+      <DependentUpon>frmBooking_DIM_AO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM_SI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM_SI.Designer.cs">
+      <DependentUpon>frmBooking_DIM_SI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM_SO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBooking_DIM_SO.Designer.cs">
+      <DependentUpon>frmBooking_DIM_SO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBooking_M_Reason.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBooking_M_Reason.Designer.cs">
+      <DependentUpon>frmBooking_M_Reason.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBooking_Unused.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBooking_Unused.Designer.cs">
+      <DependentUpon>frmBooking_Unused.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmBooking_V_Trend.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmBooking_V_Trend.Designer.cs">
+      <DependentUpon>frmBooking_V_Trend.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmCop_Card_Input.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmCop_Card_Input.Designer.cs">
+      <DependentUpon>frmCop_Card_Input.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmCop_Card_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmCop_Card_Search.Designer.cs">
+      <DependentUpon>frmCop_Card_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Arrange.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Arrange.Designer.cs">
+      <DependentUpon>frmCop_CAR_Arrange.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Input.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Input.Designer.cs">
+      <DependentUpon>frmCop_CAR_Input.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Kind.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Kind.Designer.cs">
+      <DependentUpon>frmCop_CAR_Kind.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Operation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Operation.Designer.cs">
+      <DependentUpon>frmCop_CAR_Operation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Sch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmCop_CAR_Sch.Designer.cs">
+      <DependentUpon>frmCop_CAR_Sch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmDashBoard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmDashBoard.Designer.cs">
+      <DependentUpon>frmDashBoard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_1.Designer.cs">
+      <DependentUpon>frmDashBoard_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_2.Designer.cs">
+      <DependentUpon>frmDashBoard_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_3.Designer.cs">
+      <DependentUpon>frmDashBoard_3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmDashBoard_4.Designer.cs">
+      <DependentUpon>frmDashBoard_4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmFarmInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmFarmInput.Designer.cs">
+      <DependentUpon>frmFarmInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmFarmSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmFarmSearch.Designer.cs">
+      <DependentUpon>frmFarmSearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_restDetail_bak.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_restDetail_bak.Designer.cs">
+      <DependentUpon>frmForman_pop_restDetail_bak.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_restDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_restDetail.Designer.cs">
+      <DependentUpon>frmForman_pop_restDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_rest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_rest.Designer.cs">
+      <DependentUpon>frmForman_pop_rest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmLayoutClear.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmLayoutClear.designer.cs">
+      <DependentUpon>frmLayoutClear.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmLiquidation_Status_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmLiquidation_Status_1.Designer.cs">
+      <DependentUpon>frmLiquidation_Status_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMailSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMailSetting.Designer.cs">
+      <DependentUpon>frmMailSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send.Designer.cs">
+      <DependentUpon>frmMail_Booking_Send.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send_AO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send_AO.Designer.cs">
+      <DependentUpon>frmMail_Booking_Send_AO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send_SI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send_SI.Designer.cs">
+      <DependentUpon>frmMail_Booking_Send_SI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send_SO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Booking_Send_SO.Designer.cs">
+      <DependentUpon>frmMail_Booking_Send_SO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Send.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Send.Designer.cs">
+      <DependentUpon>frmMail_Send.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Send_AO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Send_AO.Designer.cs">
+      <DependentUpon>frmMail_Send_AO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Send_SI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Send_SI.Designer.cs">
+      <DependentUpon>frmMail_Send_SI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMail_Send_SO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMail_Send_SO.Designer.cs">
+      <DependentUpon>frmMail_Send_SO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmMisu_Oversea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmMisu_Oversea.Designer.cs">
+      <DependentUpon>frmMisu_Oversea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmNew_Nomi_Fileling.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmNew_Nomi_Fileling.Designer.cs">
+      <DependentUpon>frmNew_Nomi_Fileling.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmNot_Close_Status.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmNot_Close_Status.Designer.cs">
+      <DependentUpon>frmNot_Close_Status.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmOM_Expense_Input.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmOM_Expense_Input.Designer.cs">
+      <DependentUpon>frmOM_Expense_Input.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmOM_Expense_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmOM_Expense_Search.Designer.cs">
+      <DependentUpon>frmOM_Expense_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Group_MNG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Group_MNG.Designer.cs">
+      <DependentUpon>frmPTN_Group_MNG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send_2_BAK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send_2_BAK.Designer.cs">
+      <DependentUpon>frmPTN_Mail_Send_2_BAK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send_BAK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send_BAK.Designer.cs">
+      <DependentUpon>frmPTN_Mail_Send_BAK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send.Designer.cs">
+      <DependentUpon>frmPTN_Mail_Send.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmForman.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmForman.Designer.cs">
+      <DependentUpon>frmForman.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Mail_Send_2.Designer.cs">
+      <DependentUpon>frmPTN_Mail_Send_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_MNG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_MNG.Designer.cs">
+      <DependentUpon>frmPTN_MNG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_MNG_4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_MNG_4.Designer.cs">
+      <DependentUpon>frmPTN_MNG_4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Rating_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Rating_2.Designer.cs">
+      <DependentUpon>frmPTN_Rating_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Rating_Port_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Rating_Port_2.Designer.cs">
+      <DependentUpon>frmPTN_Rating_Port_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Select_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Select_2.Designer.cs">
+      <DependentUpon>frmPTN_Select_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmPTN_Select_3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmPTN_Select_3.Designer.cs">
+      <DependentUpon>frmPTN_Select_3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmQuotation_Input.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmQuotation_Input.Designer.cs">
+      <DependentUpon>frmQuotation_Input.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmQuotation_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmQuotation_Search.Designer.cs">
+      <DependentUpon>frmQuotation_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmQuotation_Search_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmQuotation_Search_View.Designer.cs">
+      <DependentUpon>frmQuotation_Search_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRateInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRateInput.designer.cs">
+      <DependentUpon>frmRateInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRate_CarGo_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRate_CarGo_Search.Designer.cs">
+      <DependentUpon>frmRate_CarGo_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRate_C_Point.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRate_C_Point.designer.cs">
+      <DependentUpon>frmRate_C_Point.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRate_Input_FCL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRate_Input_FCL.Designer.cs">
+      <DependentUpon>frmRate_Input_FCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRate_Input_FCL_Upload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRate_Input_FCL_Upload.Designer.cs">
+      <DependentUpon>frmRate_Input_FCL_Upload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRate_Quotation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRate_Quotation.designer.cs">
+      <DependentUpon>frmRate_Quotation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRate_Quotation_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRate_Quotation_2.Designer.cs">
+      <DependentUpon>frmRate_Quotation_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmRate_Search_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmRate_Search_1.Designer.cs">
+      <DependentUpon>frmRate_Search_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmSales_Input_old.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmSales_Input_old.Designer.cs">
+      <DependentUpon>frmSales_Input_old.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmSales_Input.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmSales_Input.Designer.cs">
+      <DependentUpon>frmSales_Input.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmSales_Input_SOP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmSales_Input_SOP.Designer.cs">
+      <DependentUpon>frmSales_Input_SOP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmSales_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmSales_Search.Designer.cs">
+      <DependentUpon>frmSales_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmSRate_DongA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmSRate_DongA.Designer.cs">
+      <DependentUpon>frmSRate_DongA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmStatus_T_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmStatus_T_Setting.Designer.cs">
+      <DependentUpon>frmStatus_T_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmTelCall.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmTelCall.Designer.cs">
+      <DependentUpon>frmTelCall.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmTest.Designer.cs">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmTruck_Input.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmTruck_Input.Designer.cs">
+      <DependentUpon>frmTruck_Input.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmTruck_Statistic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmTruck_Statistic.Designer.cs">
+      <DependentUpon>frmTruck_Statistic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmTruck_Status.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmTruck_Status.Designer.cs">
+      <DependentUpon>frmTruck_Status.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmTruck_Web_Link.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmTruck_Web_Link.Designer.cs">
+      <DependentUpon>frmTruck_Web_Link.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmTruck_Web_Status.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmTruck_Web_Status.Designer.cs">
+      <DependentUpon>frmTruck_Web_Status.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmWebFmolsLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmWebFmolsLog.Designer.cs">
+      <DependentUpon>frmWebFmolsLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmWebFmolsLog_Kakao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmWebFmolsLog_Kakao.Designer.cs">
+      <DependentUpon>frmWebFmolsLog_Kakao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmWebSite.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmWebSite.Designer.cs">
+      <DependentUpon>frmWebSite.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_gonggi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmForman_pop_gonggi.Designer.cs">
+      <DependentUpon>frmForman_pop_gonggi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmWebSite_extend.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmWebSite_extend.Designer.cs">
+      <DependentUpon>frmWebSite_extend.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\frmWeekly_Work_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\frmWeekly_Work_Report.Designer.cs">
+      <DependentUpon>frmWeekly_Work_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form\List.cs" />
+    <Compile Include="Form\WaitForm1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form\WaitForm1.designer.cs">
+      <DependentUpon>WaitForm1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report\FormanCleanPost.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormanCleanPost.Designer.cs">
+      <DependentUpon>FormanCleanPost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\BookingNote_AIR.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BookingNote_AIR.Designer.cs">
+      <DependentUpon>BookingNote_AIR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\BookingNote_AIR_OUTBOUND.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BookingNote_AIR_OUTBOUND.Designer.cs">
+      <DependentUpon>BookingNote_AIR_OUTBOUND.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\BookingNote_SEA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BookingNote_SEA.Designer.cs">
+      <DependentUpon>BookingNote_SEA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\BookingNote_SEA_OUTBOUND.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BookingNote_SEA_OUTBOUND.Designer.cs">
+      <DependentUpon>BookingNote_SEA_OUTBOUND.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\BookingSchedule_SEA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\BookingSchedule_SEA.Designer.cs">
+      <DependentUpon>BookingSchedule_SEA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Booking_CNTR_SEAL_NO.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Booking_CNTR_SEAL_NO.Designer.cs">
+      <DependentUpon>Booking_CNTR_SEAL_NO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Booking__Attached_Rider.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Booking__Attached_Rider.Designer.cs">
+      <DependentUpon>Booking__Attached_Rider.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Cop_Car.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Cop_Car.Designer.cs">
+      <DependentUpon>Cop_Car.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Cop_Card.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Cop_Card.Designer.cs">
+      <DependentUpon>Cop_Card.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FCL_BookingNote_DOS.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FCL_BookingNote_DOS.Designer.cs">
+      <DependentUpon>FCL_BookingNote_DOS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FCL_BookingNote_DOS_C.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FCL_BookingNote_DOS_C.Designer.cs">
+      <DependentUpon>FCL_BookingNote_DOS_C.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormanRestReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormanRestReport.designer.cs">
+      <DependentUpon>FormanRestReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport _Draft.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport _Draft.designer.cs">
+      <DependentUpon>FormansRtReport _Draft.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport.designer.cs">
+      <DependentUpon>FormansRtReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport2.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport2.designer.cs">
+      <DependentUpon>FormansRtReport2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport3.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport3.designer.cs">
+      <DependentUpon>FormansRtReport3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport4.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport4.designer.cs">
+      <DependentUpon>FormansRtReport4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport5.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport5.designer.cs">
+      <DependentUpon>FormansRtReport5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport7.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport7.designer.cs">
+      <DependentUpon>FormansRtReport7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\FormansRtReport6.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\FormansRtReport6.designer.cs">
+      <DependentUpon>FormansRtReport6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\OM_Expense.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\OM_Expense.Designer.cs">
+      <DependentUpon>OM_Expense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Quotation2_FCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Quotation2_FCL.Designer.cs">
+      <DependentUpon>Quotation2_FCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Quotation2_FCL_WORK.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Quotation2_FCL_WORK.Designer.cs">
+      <DependentUpon>Quotation2_FCL_WORK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Quotation_FCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Quotation_FCL.Designer.cs">
+      <DependentUpon>Quotation_FCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Quotation_Print.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Quotation_Print.Designer.cs">
+      <DependentUpon>Quotation_Print.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Rate_FCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Rate_FCL.Designer.cs">
+      <DependentUpon>Rate_FCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Rate_LCL.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Rate_LCL.Designer.cs">
+      <DependentUpon>Rate_LCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SQL\f_co_member.cs" />
+    <Compile Include="SQL\f_co_performance.cs" />
+    <Compile Include="SQL\f_co_report.cs" />
+    <Compile Include="SQL\f_co_freight.cs" />
+    <Compile Include="SQL\f_co_mail_main.cs" />
+    <Compile Include="SQL\f_co_mail_send_addr.cs" />
+    <Compile Include="SQL\f_lq_dev_status.cs" />
+    <Compile Include="SQL\f_lq_maintenance_price.cs" />
+    <Compile Include="SQL\f_om_basic_freight.cs" />
+    <Compile Include="SQL\f_om_booking.cs" />
+    <Compile Include="SQL\f_om_booking_cntr.cs" />
+    <Compile Include="SQL\f_om_booking_copy_check.cs" />
+    <Compile Include="SQL\f_om_booking_dimension.cs" />
+    <Compile Include="SQL\f_om_booking_fr.cs" />
+    <Compile Include="SQL\f_om_booking_frt.cs" />
+    <Compile Include="SQL\f_om_booking_modi_reason.cs" />
+    <Compile Include="SQL\f_om_b_add_customer.cs" />
+    <Compile Include="SQL\f_om_cntr_seal.cs" />
+    <Compile Include="SQL\f_om_dashboard.cs" />
+    <Compile Include="SQL\f_om_donga_srate.cs" />
+    <Compile Include="SQL\f_om_expense.cs" />
+    <Compile Include="SQL\f_om_farm_main_1.cs" />
+    <Compile Include="SQL\f_om_farm_sub_1.cs" />
+    <Compile Include="SQL\f_om_farm_sub_2.cs" />
+    <Compile Include="SQL\f_om_house_detail.cs" />
+    <Compile Include="SQL\f_om_job_check.cs" />
+    <Compile Include="SQL\f_om_job_work.cs" />
+    <Compile Include="SQL\f_om_mail_body.cs" />
+    <Compile Include="SQL\f_om_mail_log.cs" />
+    <Compile Include="SQL\f_om_mail_rate_air_main.cs" />
+    <Compile Include="SQL\f_om_mail_rate_air_sub.cs" />
+    <Compile Include="SQL\f_om_mail_rate_sea_main.cs" />
+    <Compile Include="SQL\f_om_mail_rate_sea_sub.cs" />
+    <Compile Include="SQL\f_om_mail_sendlog_body.cs" />
+    <Compile Include="SQL\f_om_mail_sendlog_rate_air_main.cs" />
+    <Compile Include="SQL\f_om_mail_sendlog_rate_air_sub.cs" />
+    <Compile Include="SQL\f_om_mail_sendlog_rate_sea_main.cs" />
+    <Compile Include="SQL\f_om_mail_sendlog_rate_sea_sub.cs" />
+    <Compile Include="SQL\f_om_master_detail.cs" />
+    <Compile Include="SQL\f_om_memo.cs" />
+    <Compile Include="SQL\f_om_misu.cs" />
+    <Compile Include="SQL\f_om_misu_chui.cs" />
+    <Compile Include="SQL\f_om_misu_oversea.cs" />
+    <Compile Include="SQL\f_om_misu_status.cs" />
+    <Compile Include="SQL\f_om_notics.cs" />
+    <Compile Include="SQL\f_om_ptn_airport.cs" />
+    <Compile Include="SQL\f_om_ptn_mail_body.cs" />
+    <Compile Include="SQL\f_om_ptn_mail_group.cs" />
+    <Compile Include="SQL\f_om_ptn_mail_rating.cs" />
+    <Compile Include="SQL\f_om_ptn_main.cs" />
+    <Compile Include="SQL\f_om_ptn_point_log.cs" />
+    <Compile Include="SQL\f_om_ptn_seaport.cs" />
+    <Compile Include="SQL\f_om_rate.cs" />
+    <Compile Include="SQL\f_om_rate_remark.cs" />
+    <Compile Include="SQL\f_om_sales.cs" />
+    <Compile Include="SQL\f_om_sales_detail.cs" />
+    <Compile Include="SQL\f_om_sales_frt.cs" />
+    <Compile Include="SQL\f_om_sales_meeting.cs" />
+    <Compile Include="SQL\f_om_sales_ptn_detail.cs" />
+    <Compile Include="SQL\f_om_sales_sop.cs" />
+    <Compile Include="SQL\f_om_sales_target_amount.cs" />
+    <Compile Include="SQL\f_om_tel_call.cs" />
+    <Compile Include="SQL\f_om_truck_dim.cs" />
+    <Compile Include="SQL\f_om_truck_edi.cs" />
+    <Compile Include="SQL\f_om_truck_edi_cancel.cs" />
+    <Compile Include="SQL\f_om_truck_rcv_main.cs" />
+    <Compile Include="SQL\f_om_truck_rcv_trk.cs" />
+    <Compile Include="SQL\f_om_web_info.cs" />
+    <Compile Include="SQL\f_om_weekly_work_report.cs" />
+    <Compile Include="SQL\f_sI_cop.cs" />
+    <Compile Include="SQL\f_sI_cop_car_main.cs" />
+    <Compile Include="SQL\f_sI_cop_car_sub.cs" />
+    <Compile Include="SQL\f_sl_cop_card_list.cs" />
+    <Compile Include="SQL\f_sl_cop_car_kind.cs" />
+    <Compile Include="SQL\f_sl_cop_car_operation.cs" />
+    <Compile Include="SQL\f_sl_new_customer.cs" />
+    <Compile Include="SQL\f_sl_quotation.cs" />
+    <Compile Include="SQL\f_sl_quotation_dom_oth.cs" />
+    <Compile Include="SQL\f_sl_quotation_frt.cs" />
+    <Compile Include="SQL\f_sl_quo_basis.cs" />
+    <Compile Include="SQL\f_sl_quo_basis_1.cs" />
+    <Compile Include="SQL\f_sl_quo_frt.cs" />
+    <Compile Include="SQL\f_sl_quo_main.cs" />
+    <Compile Include="SQL\f_sl_quo_oth.cs" />
+    <Compile Include="SQL\f_sl_quo_sub.cs" />
+    <Compile Include="SQL\f_sl_quo_work_request.cs" />
+    <Compile Include="SQL\f_sl_q_dom_oth.cs" />
+    <Compile Include="SQL\f_web_company.cs" />
+    <Compile Include="SQL\f_web_truck_company.cs" />
+    <Compile Include="SQL\f_web_truck_trans_info.cs" />
+    <Compile Include="SQL\f_web_user.cs" />
+    <Compile Include="SQL\f_web_user_acl.cs" />
+    <Compile Include="SQL\f_web_user_log.cs" />
+    <Compile Include="SQL\sqlTest.cs" />
+    <EmbeddedResource Include="Form\frmBookingCaution.resx">
+      <DependentUpon>frmBookingCaution.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingDaily_Report.resx">
+      <DependentUpon>frmBookingDaily_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingGraphic.resx">
+      <DependentUpon>frmBookingGraphic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingInput.resx">
+      <DependentUpon>frmBookingInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingInput_AO.resx">
+      <DependentUpon>frmBookingInput_AO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingInput_SI.resx">
+      <DependentUpon>frmBookingInput_SI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingInput_SO.resx">
+      <DependentUpon>frmBookingInput_SO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingOP_Save.resx">
+      <DependentUpon>frmBookingOP_Save.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingSearch.resx">
+      <DependentUpon>frmBookingSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingStatus.resx">
+      <DependentUpon>frmBookingStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingStatus_1.resx">
+      <DependentUpon>frmBookingStatus_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingTracing.resx">
+      <DependentUpon>frmBookingTracing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBookingTracing_Detail.resx">
+      <DependentUpon>frmBookingTracing_Detail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBooking_DIM.resx">
+      <DependentUpon>frmBooking_DIM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBooking_DIM_AO.resx">
+      <DependentUpon>frmBooking_DIM_AO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBooking_DIM_SI.resx">
+      <DependentUpon>frmBooking_DIM_SI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBooking_DIM_SO.resx">
+      <DependentUpon>frmBooking_DIM_SO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBooking_M_Reason.resx">
+      <DependentUpon>frmBooking_M_Reason.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBooking_Unused.resx">
+      <DependentUpon>frmBooking_Unused.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmBooking_V_Trend.resx">
+      <DependentUpon>frmBooking_V_Trend.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmCop_Card_Input.resx">
+      <DependentUpon>frmCop_Card_Input.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmCop_Card_Search.resx">
+      <DependentUpon>frmCop_Card_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmCop_CAR_Arrange.resx">
+      <DependentUpon>frmCop_CAR_Arrange.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmCop_CAR_Input.resx">
+      <DependentUpon>frmCop_CAR_Input.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmCop_CAR_Kind.resx">
+      <DependentUpon>frmCop_CAR_Kind.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmCop_CAR_Operation.resx">
+      <DependentUpon>frmCop_CAR_Operation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmCop_CAR_Sch.resx">
+      <DependentUpon>frmCop_CAR_Sch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmDashBoard.resx">
+      <DependentUpon>frmDashBoard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmDashBoard_1.resx">
+      <DependentUpon>frmDashBoard_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmDashBoard_2.resx">
+      <DependentUpon>frmDashBoard_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmDashBoard_3.resx">
+      <DependentUpon>frmDashBoard_3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmDashBoard_4.resx">
+      <DependentUpon>frmDashBoard_4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmFarmInput.resx">
+      <DependentUpon>frmFarmInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmFarmSearch.resx">
+      <DependentUpon>frmFarmSearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmForman_pop_restDetail_bak.resx">
+      <DependentUpon>frmForman_pop_restDetail_bak.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmForman_pop_restDetail.resx">
+      <DependentUpon>frmForman_pop_restDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmForman_pop_rest.resx">
+      <DependentUpon>frmForman_pop_rest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmLayoutClear.resx">
+      <DependentUpon>frmLayoutClear.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmLiquidation_Status_1.resx">
+      <DependentUpon>frmLiquidation_Status_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMailSetting.resx">
+      <DependentUpon>frmMailSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Booking_Send.resx">
+      <DependentUpon>frmMail_Booking_Send.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Booking_Send_AO.resx">
+      <DependentUpon>frmMail_Booking_Send_AO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Booking_Send_SI.resx">
+      <DependentUpon>frmMail_Booking_Send_SI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Booking_Send_SO.resx">
+      <DependentUpon>frmMail_Booking_Send_SO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Send.resx">
+      <DependentUpon>frmMail_Send.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Send_AO.resx">
+      <DependentUpon>frmMail_Send_AO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Send_SI.resx">
+      <DependentUpon>frmMail_Send_SI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMail_Send_SO.resx">
+      <DependentUpon>frmMail_Send_SO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmMisu_Oversea.resx">
+      <DependentUpon>frmMisu_Oversea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmNew_Nomi_Fileling.resx">
+      <DependentUpon>frmNew_Nomi_Fileling.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmNot_Close_Status.resx">
+      <DependentUpon>frmNot_Close_Status.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmOM_Expense_Input.resx">
+      <DependentUpon>frmOM_Expense_Input.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmOM_Expense_Search.resx">
+      <DependentUpon>frmOM_Expense_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Group_MNG.resx">
+      <DependentUpon>frmPTN_Group_MNG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Mail_Send_2_BAK.resx">
+      <DependentUpon>frmPTN_Mail_Send_2_BAK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Mail_Send_BAK.resx">
+      <DependentUpon>frmPTN_Mail_Send_BAK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Mail_Send.resx">
+      <DependentUpon>frmPTN_Mail_Send.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmForman.resx">
+      <DependentUpon>frmForman.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Mail_Send_2.resx">
+      <DependentUpon>frmPTN_Mail_Send_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_MNG.resx">
+      <DependentUpon>frmPTN_MNG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_MNG_4.resx">
+      <DependentUpon>frmPTN_MNG_4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Rating_2.resx">
+      <DependentUpon>frmPTN_Rating_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Rating_Port_2.resx">
+      <DependentUpon>frmPTN_Rating_Port_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Select_2.resx">
+      <DependentUpon>frmPTN_Select_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmPTN_Select_3.resx">
+      <DependentUpon>frmPTN_Select_3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmQuotation_Input.resx">
+      <DependentUpon>frmQuotation_Input.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmQuotation_Search.resx">
+      <DependentUpon>frmQuotation_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmQuotation_Search_View.resx">
+      <DependentUpon>frmQuotation_Search_View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRateInput.resx">
+      <DependentUpon>frmRateInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRate_CarGo_Search.resx">
+      <DependentUpon>frmRate_CarGo_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRate_C_Point.resx">
+      <DependentUpon>frmRate_C_Point.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRate_Input_FCL.resx">
+      <DependentUpon>frmRate_Input_FCL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRate_Input_FCL_Upload.resx">
+      <DependentUpon>frmRate_Input_FCL_Upload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRate_Quotation.resx">
+      <DependentUpon>frmRate_Quotation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRate_Quotation_2.resx">
+      <DependentUpon>frmRate_Quotation_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmRate_Search_1.resx">
+      <DependentUpon>frmRate_Search_1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmSales_Input_old.resx">
+      <DependentUpon>frmSales_Input_old.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmSales_Input.resx">
+      <DependentUpon>frmSales_Input.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmSales_Input_SOP.resx">
+      <DependentUpon>frmSales_Input_SOP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmSales_Search.resx">
+      <DependentUpon>frmSales_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmSRate_DongA.resx">
+      <DependentUpon>frmSRate_DongA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmStatus_T_Setting.resx">
+      <DependentUpon>frmStatus_T_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmTelCall.resx">
+      <DependentUpon>frmTelCall.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmTest.resx">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmTruck_Input.resx">
+      <DependentUpon>frmTruck_Input.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmTruck_Statistic.resx">
+      <DependentUpon>frmTruck_Statistic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmTruck_Status.resx">
+      <DependentUpon>frmTruck_Status.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmTruck_Web_Link.resx">
+      <DependentUpon>frmTruck_Web_Link.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmTruck_Web_Status.resx">
+      <DependentUpon>frmTruck_Web_Status.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmWebFmolsLog.resx">
+      <DependentUpon>frmWebFmolsLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmWebFmolsLog_Kakao.resx">
+      <DependentUpon>frmWebFmolsLog_Kakao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmWebSite.resx">
+      <DependentUpon>frmWebSite.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmForman_pop_gonggi.resx">
+      <DependentUpon>frmForman_pop_gonggi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmWebSite_extend.resx">
+      <DependentUpon>frmWebSite_extend.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\frmWeekly_Work_Report.resx">
+      <DependentUpon>frmWeekly_Work_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form\WaitForm1.resx">
+      <DependentUpon>WaitForm1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Report\FormanCleanPost.resx">
+      <DependentUpon>FormanCleanPost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BookingNote_AIR.resx">
+      <DependentUpon>BookingNote_AIR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BookingNote_AIR_OUTBOUND.resx">
+      <DependentUpon>BookingNote_AIR_OUTBOUND.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BookingNote_SEA.resx">
+      <DependentUpon>BookingNote_SEA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BookingNote_SEA_OUTBOUND.resx">
+      <DependentUpon>BookingNote_SEA_OUTBOUND.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\BookingSchedule_SEA.resx">
+      <DependentUpon>BookingSchedule_SEA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Booking_CNTR_SEAL_NO.resx">
+      <DependentUpon>Booking_CNTR_SEAL_NO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Booking__Attached_Rider.resx">
+      <DependentUpon>Booking__Attached_Rider.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Cop_Car.resx">
+      <DependentUpon>Cop_Car.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Cop_Card.resx">
+      <DependentUpon>Cop_Card.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FCL_BookingNote_DOS.resx">
+      <DependentUpon>FCL_BookingNote_DOS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FCL_BookingNote_DOS_C.resx">
+      <DependentUpon>FCL_BookingNote_DOS_C.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormanRestReport.resx">
+      <DependentUpon>FormanRestReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport _Draft.resx">
+      <DependentUpon>FormansRtReport _Draft.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport.resx">
+      <DependentUpon>FormansRtReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport2.resx">
+      <DependentUpon>FormansRtReport2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport3.resx">
+      <DependentUpon>FormansRtReport3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport4.resx">
+      <DependentUpon>FormansRtReport4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport5.resx">
+      <DependentUpon>FormansRtReport5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport7.resx">
+      <DependentUpon>FormansRtReport7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\FormansRtReport6.resx">
+      <DependentUpon>FormansRtReport6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\OM_Expense.resx">
+      <DependentUpon>OM_Expense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Quotation2_FCL.resx">
+      <DependentUpon>Quotation2_FCL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Quotation2_FCL_WORK.resx">
+      <DependentUpon>Quotation2_FCL_WORK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Quotation_FCL.resx">
+      <DependentUpon>Quotation_FCL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Quotation_Print.resx">
+      <DependentUpon>Quotation_Print.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Rate_FCL.resx">
+      <DependentUpon>Rate_FCL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Rate_LCL.resx">
+      <DependentUpon>Rate_LCL.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="DataSet1.xsc">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DataSet1.xss">
+      <DependentUpon>DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\서류_1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sign.JPG" />
+    <None Include="Resources\Truck_Account.png" />
+    <None Include="Resources\T_Down.png" />
+    <None Include="Resources\yellow-ball.png" />
+    <None Include="Resources\won.png" />
+    <None Include="Resources\Write_2.png" />
+    <None Include="Resources\Truck_16.png" />
+    <None Include="Resources\red-ball.png" />
+    <None Include="Resources\seaport_S.png" />
+    <None Include="Resources\서류_12.png" />
+    <None Include="Resources\small_lock_close.png" />
+    <None Include="Resources\Star.png" />
+    <None Include="Resources\오른쪽_삼각.gif" />
+    <None Include="Resources\왼쪽_삼각.gif" />
+    <None Include="Resources\서류_6.png" />
+    <None Include="Resources\TelePhone.png" />
+    <None Include="Resources\seaport_E.png" />
+    <None Include="Resources\서류_7.png" />
+    <None Include="Resources\SEA_32.png" />
+    <None Include="Resources\지구_컴.png" />
+    <None Include="Resources\TEL_CALL_1.gif" />
+    <None Include="Resources\TEL_CALL.gif" />
+    <None Include="Resources\그래프.gif" />
+    <None Include="Resources\압정_1.gif" />
+    <None Include="Resources\Tools.gif" />
+    <None Include="Resources\지구.gif" />
+    <None Include="Resources\Save.gif" />
+    <None Include="Resources\검색_21.png" />
+    <None Include="Resources\X.png" />
+    <None Include="Resources\Quit_21.png" />
+    <None Include="Resources\Write_3.gif" />
+    <None Include="Resources\검색_2.png" />
+    <None Include="Resources\23.gif" />
+    <None Include="Resources\14.png" />
+    <Content Include="OMS.ico" />
+    <Content Include="Resources\25.png" />
+    <None Include="Resources\Quit_2.gif" />
+    <None Include="Resources\Delete_2.png" />
+    <None Include="Resources\Mail_1.gif" />
+    <None Include="Resources\Lock_2.gif" />
+    <None Include="Resources\301.gif" />
+    <None Include="Resources\6.gif" />
+    <None Include="Resources\Download.gif" />
+    <None Include="Resources\57.gif" />
+    <None Include="Resources\59.png" />
+    <None Include="Resources\Excel.gif" />
+    <None Include="Resources\blank.gif" />
+    <None Include="Resources\29.png" />
+    <None Include="Resources\AIR_32.png" />
+    <None Include="Resources\AIR_1.png" />
+    <None Include="Resources\77.png" />
+    <None Include="Resources\Chart.png" />
+    <None Include="Resources\copy.png" />
+    <None Include="Resources\airport_E.png" />
+    <None Include="Resources\airport_S.png" />
+    <None Include="Resources\Cell_phone.png" />
+    <None Include="Resources\Dept.png" />
+    <None Include="Resources\6.png" />
+    <None Include="Resources\email_16x16.png" />
+    <None Include="Resources\container.png" />
+    <None Include="Resources\blue-ball.png" />
+    <None Include="Resources\Console.png" />
+    <None Include="Resources\black.png" />
+    <None Include="Resources\dallar.png" />
+    <None Include="Resources\create_document.png" />
+    <None Include="Resources\cfs.png" />
+    <None Include="Resources\28.png" />
+    <None Include="Resources\customs.png" />
+    <None Include="Resources\Caution.png" />
+    <None Include="Resources\cfs_16.png" />
+    <None Include="Resources\customs_16.png" />
+    <None Include="Resources\create_document_16.png" />
+    <None Include="Resources\b_r_ball.png" />
+    <None Include="Resources\bg_black.png" />
+    <Content Include="Resources\CAR_hyuna_1.jpg" />
+    <Content Include="Resources\Excel.png" />
+    <None Include="Resources\PDF.gif" />
+    <None Include="Resources\Lock_3.gif" />
+    <None Include="Resources\Lock_4.gif" />
+    <None Include="Resources\Lock_1.gif" />
+    <None Include="Resources\Person.gif" />
+    <None Include="Resources\Person.png" />
+    <None Include="Resources\FM_Mark.gif" />
+    <None Include="Resources\FM_Logo_1.gif" />
+    <None Include="Resources\FM_Logo.jpg" />
+    <None Include="Resources\Fax.png" />
+    <None Include="Resources\PDF_1.png" />
+    <None Include="Resources\Print_2.gif" />
+    <None Include="Resources\modify.png" />
+    <None Include="Resources\mail-yellow.png" />
+    <None Include="Resources\mail_blue.png" />
+    <None Include="Resources\mail_red.png" />
+    <None Include="Resources\LCL_Cargo.png" />
+    <None Include="Resources\Lock_2.png" />
+    <None Include="Resources\mail-yellow_32.png" />
+    <None Include="Resources\mail_red_32.png" />
+    <None Include="Resources\Mail_1.png" />
+    <None Include="Resources\mail_blue_32.png" />
+    <None Include="Resources\mail_green_32.png" />
+    <None Include="Resources\insurance.png" />
+    <None Include="Resources\packing.png" />
+    <None Include="Resources\Paper_Pen.png" />
+    <None Include="Resources\insurance_16.png" />
+    <None Include="Resources\packing_16.png" />
+    <None Include="Resources\mail_green_16.png" />
+    <None Include="Resources\farming.png" />
+    <None Include="Resources\new_arrival.png" />
+    <None Include="Resources\mail_purple_32.png" />
+    <None Include="Resources\mail_purple_16.png" />
+    <Content Include="Resources\icon_car.png" />
+    <Content Include="Resources\icon_car1.png" />
+    <Content Include="Resources\icon_car2.png" />
+    <Content Include="Resources\icon_truck.png" />
+    <Content Include="Resources\Quit_2.png" />
+    <None Include="Resources\DB.gif" />
+    <None Include="Resources\30.gif" />
+    <Content Include="Resources\48.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5%28x86 및 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\F_LOGIS_CODE\F_LOGIS_CODE\F_LOGIS_CODE.csproj">
+      <Project>{7ee7d378-0223-4500-bf37-f877386e97cf}</Project>
+      <Name>F_LOGIS_CODE</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
